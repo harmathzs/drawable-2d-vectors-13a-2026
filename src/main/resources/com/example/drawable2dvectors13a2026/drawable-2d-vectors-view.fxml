@@ -5,10 +5,7 @@
 <?import javafx.scene.control.*?>
 <?import javafx.scene.layout.*?>
 
-
-<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1"
-fx:controller="com.example.drawable2dvectors13a2026.Drawable2DVectorsController"
->
+<BorderPane maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="800.0" xmlns="http://javafx.com/javafx/17.0.2-ea" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.drawable2dvectors13a2026.Drawable2DVectorsController">
    <top>
       <MenuBar BorderPane.alignment="CENTER">
         <menus>
@@ -46,9 +43,11 @@ fx:controller="com.example.drawable2dvectors13a2026.Drawable2DVectorsController"
                   <TextField fx:id="byField" layoutX="126.0" layoutY="10.0" prefHeight="25.0" prefWidth="77.0" promptText="y" text="4" />
                </children>
             </HBox>
-            <HBox prefHeight="15.0" prefWidth="800.0">
+            <HBox prefHeight="15.0" prefWidth="800.0" spacing="10.0">
                <children>
-                  <Button onAction="#handleDraw" mnemonicParsing="false" text="Draw" />
+                  <Button mnemonicParsing="false" onAction="#handleDraw" text="Draw" />
+                  <Button mnemonicParsing="false" onAction="#handleDrawSum" text="a + b" />
+                  <Button mnemonicParsing="false" onAction="#handleDrawDifference" text="a - b" />
                </children>
             </HBox>
             <Label text="A = (3, 2), B = (-2, 4)" wrapText="true" />

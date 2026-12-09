@@ -96,4 +96,12 @@ public class Drawable2DVectorsController implements Initializable {
 
         // TODO - update bottom label
     }
+
+    public void handleDrawSum(ActionEvent actionEvent) {
+        // TODO - implement handleDrawSum method
+    }
+
+    public void handleDrawDifference(ActionEvent actionEvent) {
+        // TODO - implement handleDrawDifference method
+    }
 }

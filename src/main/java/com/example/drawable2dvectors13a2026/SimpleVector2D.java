@@ -181,8 +181,7 @@ public class SimpleVector2D implements ISimpleVector2D {
      */
     @Override
     public double arg() {
-        // TODO - implement arg method
-        return 0;
+        return Math.atan2(getY(), getX());
     }
 
     /**
@@ -215,8 +214,7 @@ public class SimpleVector2D implements ISimpleVector2D {
      */
     @Override
     public boolean isZero() {
-        // TODO - implement isZero method
-        return false;
+        return Math.abs(getX()) < DELTA && Math.abs(getY()) < DELTA;
     }
 
     /**

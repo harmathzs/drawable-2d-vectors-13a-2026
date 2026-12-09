@@ -101,7 +101,7 @@ public class DrawableVector2D extends SimpleVector2D {
             gc.strokeLine(endX, endY, x2, y2);
 
             // Label
-            // gc.fillText(label, endX + 8, endY - 8);
+            gc.fillText(label, endX + 8, endY - 8);
         }
 
 

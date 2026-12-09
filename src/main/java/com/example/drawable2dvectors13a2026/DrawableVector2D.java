@@ -80,7 +80,9 @@ public class DrawableVector2D extends SimpleVector2D {
         gc.setLineWidth(2.5);
 
         // Vector body
-        // gc.strokeLine(startX, startY, endX, endY);
+        int endX = (int) (originX + getX() * Math.abs(scale));
+        int endY = (int) (originY - getY() * Math.abs(scale));
+        gc.strokeLine(originX, originY, endX, endY);
 
         // Arrowhead
 
@@ -94,5 +96,7 @@ public class DrawableVector2D extends SimpleVector2D {
 
         // Label
         // gc.fillText(label, endX + 8, endY - 8);
+
+        gc.save();
     }
 }

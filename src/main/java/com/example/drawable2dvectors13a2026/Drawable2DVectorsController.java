@@ -12,6 +12,8 @@ import java.net.URL;
 import java.util.ResourceBundle;
 
 public class Drawable2DVectorsController implements Initializable {
+    public static final int SCALE = 45;
+
     @FXML
     public Canvas canvas;
 
@@ -62,6 +64,10 @@ public class Drawable2DVectorsController implements Initializable {
         // TODO - draw coordinate system grid
 
         // TODO - draw vectors
+        vectorA.draw(gc, originX, originY, SCALE);
+        vectorB.draw(gc, originX, originY, SCALE);
+
+        gc.save();
     }
 
     private void updateVectorsData() {

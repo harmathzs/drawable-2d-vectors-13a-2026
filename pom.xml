@@ -61,7 +61,7 @@
                         <id>default-cli</id>
                         <configuration>
                             <mainClass>
-                                com.example.drawable2dvectors13a2026/com.example.drawable2dvectors13a2026.HelloApplication
+                                com.example.drawable2dvectors13a2026/com.example.drawable2dvectors13a2026.Drawable2DVectorsApplication
                             </mainClass>
                             <launcher>app</launcher>
                             <jlinkZipName>app</jlinkZipName>

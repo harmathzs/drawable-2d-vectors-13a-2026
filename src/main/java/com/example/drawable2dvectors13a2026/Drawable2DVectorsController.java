@@ -1,8 +1,10 @@
 package com.example.drawable2dvectors13a2026;
 
+import javafx.event.ActionEvent;
 import javafx.fxml.FXML;
 import javafx.fxml.Initializable;
 import javafx.scene.canvas.Canvas;
+import javafx.scene.canvas.GraphicsContext;
 import javafx.scene.control.TextField;
 import javafx.scene.paint.Color;
 
@@ -34,5 +36,45 @@ public class Drawable2DVectorsController implements Initializable {
         double bx = Double.parseDouble(bxField.getText());
         double by = Double.parseDouble(byField.getText());
         vectorB = new DrawableVector2D(bx, by, Color.BLUE, "b");
+    }
+
+    public void handleDraw(ActionEvent actionEvent) {
+        updateVectorsData();
+        drawCanvas();
+    }
+
+    private void drawCanvas() {
+        // Canvas-ból GraphicsContext-et kell készíteni
+        GraphicsContext gc = canvas.getGraphicsContext2D();
+
+        // szélesség, magasság, origó, háttérszín
+        int width = (int) canvas.getWidth();
+        int height = (int) canvas.getHeight();
+        int originX = width / 2;
+        int originY = height / 2;
+        Color backgroundColor = Color.web("#FAFAFA");
+
+        // háttérszínnel kitöltés
+        gc.clearRect(0, 0, width-1, height-1);
+        gc.setFill(backgroundColor);
+        gc.fillRect(0, 0, width-1, height-1);
+
+        // TODO - draw coordinate system grid
+
+        // TODO - draw vectors
+    }
+
+    private void updateVectorsData() {
+        double ax = Double.parseDouble(axField.getText());
+        double ay = Double.parseDouble(ayField.getText());
+        vectorA.setX(ax);
+        vectorA.setY(ay);
+
+        double bx = Double.parseDouble(bxField.getText());
+        double by = Double.parseDouble(byField.getText());
+        vectorB.setX(bx);
+        vectorB.setY(by);
+
+        // TODO - update bottom label
     }
 }

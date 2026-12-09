@@ -48,7 +48,7 @@ fx:controller="com.example.drawable2dvectors13a2026.Drawable2DVectorsController"
             </HBox>
             <HBox prefHeight="15.0" prefWidth="800.0">
                <children>
-                  <Button mnemonicParsing="false" text="Draw" />
+                  <Button onAction="#handleDraw" mnemonicParsing="false" text="Draw" />
                </children>
             </HBox>
             <Label text="A = (3, 2), B = (-2, 4)" wrapText="true" />

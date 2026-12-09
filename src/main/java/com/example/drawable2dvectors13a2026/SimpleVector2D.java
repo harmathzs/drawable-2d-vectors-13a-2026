@@ -81,8 +81,7 @@ public class SimpleVector2D implements ISimpleVector2D {
      */
     @Override
     public double length() {
-        // TODO - implement length method
-        return 0;
+        return Math.sqrt( getX()*getX() + getY()*getY() );
     }
 
     /**
@@ -106,8 +105,9 @@ public class SimpleVector2D implements ISimpleVector2D {
      */
     @Override
     public ISimpleVector2D subtract(ISimpleVector2D other) {
-        // TODO - implement subtract method
-        return null;
+        setX(getX() - other.getX());
+        setY(getY() - other.getY());
+        return this;
     }
 
     /**

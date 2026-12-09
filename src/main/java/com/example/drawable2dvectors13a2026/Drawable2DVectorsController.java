@@ -70,6 +70,11 @@ public class Drawable2DVectorsController implements Initializable {
         for (double y = originY % SCALE; y<height; y += SCALE) {
             gc.strokeLine(0, y, width-1, y);
         }
+        // draw coordinate system axis
+        gc.setStroke(Color.DARKGRAY);
+        gc.setLineWidth(1.5);
+        gc.strokeLine(0, height/2.0, width-1, height/2.0);
+        gc.strokeLine(width/2.0, 0, width/2.0, height-1);
 
         // draw vectors
         vectorA.draw(gc, originX, originY, SCALE);

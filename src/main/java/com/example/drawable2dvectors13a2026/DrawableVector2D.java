@@ -85,17 +85,26 @@ public class DrawableVector2D extends SimpleVector2D {
         gc.strokeLine(originX, originY, endX, endY);
 
         // Arrowhead
+        if (!isZero()) {
+            double arrowLength = 12;
+            double arrowAngle = Math.PI / 6;
+
+            // double angle = arg(); // instead of arg:
+            double angle = Math.atan2(endY - originY, endX - originX);
+
+            double x1 = endX - arrowLength * Math.cos(angle - arrowAngle);
+            double y1 = endY - arrowLength * Math.sin(angle - arrowAngle);
+            double x2 = endX - arrowLength * Math.cos(angle + arrowAngle);
+            double y2 = endY - arrowLength * Math.sin(angle + arrowAngle);
+
+            gc.strokeLine(endX, endY, x1, y1);
+            gc.strokeLine(endX, endY, x2, y2);
+
+            // Label
+            // gc.fillText(label, endX + 8, endY - 8);
+        }
 
 
-        double arrowLength = 12;
-        double arrowAngle = Math.PI / 6;
-
-
-
-
-
-        // Label
-        // gc.fillText(label, endX + 8, endY - 8);
 
         gc.save();
     }

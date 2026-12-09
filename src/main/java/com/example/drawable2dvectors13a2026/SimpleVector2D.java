@@ -159,8 +159,7 @@ public class SimpleVector2D implements ISimpleVector2D {
      */
     @Override
     public ISimpleVector2D normalize() {
-        // TODO - implement normalize method
-        return null;
+        return divide(length()); // Math.abs() would be needed ...
     }
 
     /**

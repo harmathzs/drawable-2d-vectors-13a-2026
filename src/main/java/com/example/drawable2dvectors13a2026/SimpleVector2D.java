@@ -81,6 +81,7 @@ public class SimpleVector2D implements ISimpleVector2D {
      */
     @Override
     public double length() {
+        // TODO - implement length method
         return 0;
     }
 
@@ -105,6 +106,7 @@ public class SimpleVector2D implements ISimpleVector2D {
      */
     @Override
     public ISimpleVector2D subtract(ISimpleVector2D other) {
+        // TODO - implement subtract method
         return null;
     }
 
@@ -116,6 +118,7 @@ public class SimpleVector2D implements ISimpleVector2D {
      */
     @Override
     public ISimpleVector2D multiply(double scalar) {
+        // TODO - implement multiply method
         return null;
     }
 
@@ -127,6 +130,7 @@ public class SimpleVector2D implements ISimpleVector2D {
      */
     @Override
     public ISimpleVector2D divide(double scalar) {
+        // TODO - implement divide method
         return null;
     }
 
@@ -137,6 +141,7 @@ public class SimpleVector2D implements ISimpleVector2D {
      */
     @Override
     public ISimpleVector2D negate() {
+        // TODO - implement negate method
         return null;
     }
 
@@ -147,6 +152,7 @@ public class SimpleVector2D implements ISimpleVector2D {
      */
     @Override
     public ISimpleVector2D normalize() {
+        // TODO - implement normalize method
         return null;
     }
 
@@ -158,6 +164,7 @@ public class SimpleVector2D implements ISimpleVector2D {
      */
     @Override
     public double dot(ISimpleVector2D other) {
+        // TODO - implement dot method
         return 0;
     }
 
@@ -168,6 +175,7 @@ public class SimpleVector2D implements ISimpleVector2D {
      */
     @Override
     public double arg() {
+        // TODO - implement arg method
         return 0;
     }
 
@@ -179,6 +187,7 @@ public class SimpleVector2D implements ISimpleVector2D {
      */
     @Override
     public double angleBetween(ISimpleVector2D other) {
+        // TODO - implement angleBetween method
         return 0;
     }
 
@@ -189,6 +198,7 @@ public class SimpleVector2D implements ISimpleVector2D {
      */
     @Override
     public boolean isUnitary() {
+        // TODO - implement isUnitary method
         return false;
     }
 
@@ -199,6 +209,7 @@ public class SimpleVector2D implements ISimpleVector2D {
      */
     @Override
     public boolean isZero() {
+        // TODO - implement isZero method
         return false;
     }
 
@@ -210,6 +221,7 @@ public class SimpleVector2D implements ISimpleVector2D {
      */
     @Override
     public boolean isParallelTo(ISimpleVector2D other) {
+        // TODO - implement isParallelTo method
         return false;
     }
 
@@ -222,6 +234,7 @@ public class SimpleVector2D implements ISimpleVector2D {
      */
     @Override
     public boolean isPerpendicularTo(ISimpleVector2D other) {
+        // TODO - implement isPerpendicularTo method
         return false;
     }
 
@@ -232,6 +245,7 @@ public class SimpleVector2D implements ISimpleVector2D {
      */
     @Override
     public ISimpleVector2D clone() {
+        // TODO - implement clone method
         return null;
     }
 
@@ -242,6 +256,7 @@ public class SimpleVector2D implements ISimpleVector2D {
      */
     @Override
     public ISimpleVector2D perpendicular() {
+        // TODO - implement perpendicular method
         return null;
     }
 

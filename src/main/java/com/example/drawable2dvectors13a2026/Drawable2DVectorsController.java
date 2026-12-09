@@ -61,9 +61,17 @@ public class Drawable2DVectorsController implements Initializable {
         gc.setFill(backgroundColor);
         gc.fillRect(0, 0, width-1, height-1);
 
-        // TODO - draw coordinate system grid
+        // draw coordinate system grid
+        gc.setStroke(Color.LIGHTGRAY);
+        gc.setLineWidth(1);
+        for (double x = originX % SCALE; x<width; x += SCALE) {
+            gc.strokeLine(x, 0, x, height-1);
+        }
+        for (double y = originY % SCALE; y<height; y += SCALE) {
+            gc.strokeLine(0, y, width-1, y);
+        }
 
-        // TODO - draw vectors
+        // draw vectors
         vectorA.draw(gc, originX, originY, SCALE);
         vectorB.draw(gc, originX, originY, SCALE);
 

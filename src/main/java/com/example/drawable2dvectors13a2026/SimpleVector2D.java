@@ -1,6 +1,8 @@
 package com.example.drawable2dvectors13a2026;
 
 public class SimpleVector2D implements ISimpleVector2D {
+    private final double DELTA = 0.00001;
+
     private double x;
     private double y;
 
@@ -130,8 +132,13 @@ public class SimpleVector2D implements ISimpleVector2D {
      */
     @Override
     public ISimpleVector2D divide(double scalar) {
-        // TODO - implement divide method
-        return null;
+        if (scalar < DELTA) {
+            throw new ArithmeticException("Division by zero!");
+        }
+
+        setX(getX()/scalar);
+        setY(getY()/scalar);
+        return this;
     }
 
     /**
